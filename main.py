@@ -1,9 +1,14 @@
 import os
 
-# The unsendable line: enthusiasm attached,
-# deadline doing parkour in the calendar.
-# Revised: parkour deadline, attached enthusiasm.
-LINE = 'Per my last email, I have attached the enthusiasm you requested; the actual deadline is still doing parkour in my calendar.'
+# Boss-line entry: the email you draft at midnight and delete
+# at dawn. Enthusiasm attached as requested; the deadline,
+# meanwhile, is doing parkour across the calendar.
+# Revision: attached enthusiasm, parkour deadline.
+LINE = (
+    "Per my last email, I have attached the enthusiasm you "
+    "requested; the actual deadline is still doing parkour "
+    "in my calendar."
+)
 
 
 def main():
