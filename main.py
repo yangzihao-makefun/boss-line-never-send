@@ -4,6 +4,8 @@ import os
 # at dawn. Enthusiasm attached as requested; the deadline,
 # meanwhile, is doing parkour across the calendar.
 # Revision: attached enthusiasm, parkour deadline.
+# Sent version will say "sounds good, thanks" instead.
+# The draft folder knows the truth about both of us.
 LINE = (
     "Per my last email, I have attached the enthusiasm you "
     "requested; the actual deadline is still doing parkour "
